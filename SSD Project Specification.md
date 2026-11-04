@@ -70,28 +70,27 @@ _Topic-specific functional requirements will be added once the topic is decided.
 
 ## 4. Use Cases
 
-The course requires at least 3 use cases per student (9 total). The use cases below cover the platform features that are needed regardless of the topic; the topic-specific use cases will be added once the topic is decided.
+The use cases below cover the platform features that are needed regardless of the topic; the topic-specific use cases will be added once the topic is decided.
 
-| # | Use case | Actor(s) | Responsible |
-|---|---|---|---|
-| UC1 | Register an account with email & password (receives a confirmation email) | Visitor, Email service | _<Student>_ |
-| UC2 | Log in with email & password or with Google | Visitor, OAuth provider | _<Student>_ |
-| UC3 | Reset a forgotten password via email | Registered User, Email service | _<Student>_ |
-| UC4 | View and edit own profile (including profile picture upload) | Registered User | _<Student>_ |
-| UC5 | Upload and view media files (images / audio / video) | Registered User, Administrator | _<Student>_ |
-| UC6 | Receive real-time updates when content changes | Visitor, Registered User | _<Student>_ |
-| UC7 | Create, edit and delete content entries from the CMS | Administrator | _<Student>_ |
-| UC8 | Manage the media library from the CMS | Administrator | _<Student>_ |
-| UC9 | Manage user accounts and roles from the CMS | Administrator | _<Student>_ |
-| UC10+ | _Topic-specific use cases – to be decided_ | | |
+| # | Use case | Actor(s) |
+|---|---|---|
+| UC1 | Register an account with email & password (receives a confirmation email) | Visitor, Email service |
+| UC2 | Log in with email & password or with Google | Visitor, OAuth provider |
+| UC3 | Reset a forgotten password via email | Registered User, Email service |
+| UC4 | View and edit own profile (including profile picture upload) | Registered User |
+| UC5 | Upload and view media files (images / audio / video) | Registered User, Administrator |
+| UC6 | Receive real-time updates when content changes | Visitor, Registered User |
+| UC7 | Create, edit and delete content entries from the CMS | Administrator |
+| UC8 | Manage the media library from the CMS | Administrator |
+| UC9 | Manage user accounts and roles from the CMS | Administrator |
+| UC10+ | _Topic-specific use cases – to be decided_ | |
 
----
 
 ## 5. Architecture
 
 ### 5.1 Overview
 
-![mermaid-diagram](assets/mermaid-diagram.png)
+![mermaid-diagram](assets/mermaid-diagram.png)  
 
 ### 5.2 Containers
 
