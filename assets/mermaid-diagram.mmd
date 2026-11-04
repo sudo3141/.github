@@ -1,0 +1,24 @@
+flowchart LR
+    user([User / Browser])
+
+    subgraph vm[Hetzner VM - Docker host]
+        subgraph net[Internal Docker bridge network]
+            fe["Frontend<br/>Angular SPA<br/>Nginx (Alpine)"]
+            be["Backend + CMS<br/>ASP.NET Core Web API<br/>SignalR · EF Core"]
+            db[("Database<br/>MariaDB :3306")]
+        end
+        media[(Media volume)]
+        dbdata[(Database volume)]
+    end
+
+    oauth[[Google OAuth]]
+    mail[[SMTP email service]]
+
+    user -- "HTTPS :443 (domain)" --> fe
+    user -. OAuth flow .-> oauth
+    fe -- "REST /api" --> be
+    fe <-->|"WebSocket /hubs (SignalR)"| be
+    be -- "SQL (EF Core)" --> db
+    be --- media
+    db --- dbdata
+    be -- email --> mail
